@@ -1,6 +1,7 @@
 # Signal Tarot
 
-Signal Tarot is a completely local Windows desktop prototype. It combines a
+Signal Tarot is a completely local Windows desktop prototype, with a version that
+runs in the browser. It combines a
 session nonce with the values, ordering, direction, and high-resolution timing
 of control movements. The resulting seed selects a Major Arcana card and its
 upright or reversed orientation.
@@ -11,7 +12,31 @@ manuscripts. It has no networking, accounts, analytics, or runtime generative
 AI. Optional narration uses the built-in Windows speech engine and remains
 entirely local.
 
-## Run it
+## Use it in a browser
+
+**https://thetriumphantfox.github.io/Tarot/** runs the same instrument on a
+computer or phone, with no install. The code is in `web/`: plain HTML, CSS and
+JavaScript, with no server side.
+
+- The v4 seed protocol is ported step for step. `tests/test_web_parity.py` gives
+  both versions the same nonce, clock and entropy and requires the same seeds,
+  cards and orientations. Fresh entropy comes from the browser's cryptographic
+  generator, and the browser's clock is coarser than the Windows one.
+- Keep the page open while it listens. Browsers slow the timers of a hidden page,
+  so switching away stops the measurement without drawing any cards.
+- There are no accounts, ads or analytics, and readings are never saved or sent.
+  The page loads its own files from GitHub Pages. All the small card faces are
+  fetched up front; opening a card's detail view fetches its large image, unless
+  `SAVE ALL ART FOR OFFLINE` has already stored the deck.
+- Once loaded it also works offline and can be added to a phone's home screen.
+- Narration only uses voices that run on the device, and shows `VOICE
+  UNAVAILABLE` when there are none.
+
+After changing the cards, spreads or artwork, run `python tools/build-web.py`
+(needs ImageMagick; `--data-only` skips the art). Every push to `main` that
+touches the web version is tested and published by `.github/workflows/pages.yml`.
+
+## Run it on Windows
 
 For the standalone Windows release, download and run `Signal Tarot 0.7.exe`.
 It contains the Python runtime, deck data, card thumbnails, and local speech
@@ -90,7 +115,7 @@ reversed display thumbnails.
 
 ## Privacy
 
-The program deliberately makes no network requests and stores no readings or
+The Windows program deliberately makes no network requests and stores no readings or
 interaction history. The rolling interaction digest stays in memory until the
 application closes or the reading is reset.
 

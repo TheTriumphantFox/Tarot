@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Signal Tarot</title>
+<meta name="description" content="Tune the instrument, hold your question, and draw from the 78 cards of the Thorn Reliquary. 44 spreads, no accounts, no ads, nothing saved.">
+<meta name="theme-color" content="#0b0e12">
+<meta property="og:title" content="Signal Tarot">
+<meta property="og:description" content="Tune the instrument, hold your question, and draw from the Thorn Reliquary.">
+<meta property="og:image" content="https://thetriumphantfox.github.io/Tarot/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Signal Tarot</h1>
+    <p class="subtitle">78-card multi-seed instrument · No accounts · Nothing saved</p>
+  </div>
+  <p class="subtitle" id="sigil"></p>
+</header>
+<main>
+  <section id="controls" aria-label="Instrument controls"></section>
+  <section id="result" aria-label="Reading">
+    <div id="content">
+      <p id="status" role="status">THE SIGNAL IS QUIET</p>
+      <canvas id="meter" aria-hidden="true"></canvas>
+      <p id="description"></p>
+      <div id="art"></div>
+      <h2 id="card-name">—</h2>
+      <p id="orientation">TUNE THE INSTRUMENT TO BEGIN</p>
+      <p id="keywords"></p>
+      <div id="reading"></div>
+      <div id="extras">
+        <label id="voice-label"><input type="checkbox" id="voice" disabled> <span>VOICE UNAVAILABLE</span></label>
+        <button id="offline" class="quiet" type="button" hidden>SAVE ALL ART FOR OFFLINE</button>
+      </div>
+      <footer>
+        <p>Signal Tarot is a reflective spiritual tool. It does not claim to verify spirit communication and should not replace medical, legal, financial, or mental-health advice.</p>
+        <p>Readings stay on this device and are never saved. <a href="https://github.com/TheTriumphantFox/Tarot">Source and Windows app</a></p>
+      </footer>
+    </div>
+    <div id="overlay" hidden><p>Concentrate on Your Question</p></div>
+  </section>
+</main>
+<nav id="bar" aria-label="Draw">
+  <p id="deck"></p>
+  <select id="spread" aria-label="Spread"></select>
+  <button id="draw" type="button" disabled>DRAW 1 CARD</button>
+  <button id="reset" class="quiet" type="button">RESET DECK</button>
+</nav>
+<noscript>Signal Tarot needs JavaScript to run its instrument.</noscript>
+</body>
+</html>

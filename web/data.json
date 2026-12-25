@@ -1,0 +1,2386 @@
+{
+ "cards": [
+  {
+   "id": "major_00_the_fool",
+   "name": "The Fool",
+   "arcana": "major",
+   "suit": null,
+   "rank": "0",
+   "upright": {
+    "keywords": [
+     "beginnings",
+     "trust",
+     "possibility"
+    ],
+    "text": "A beginning is opening before you without a complete map. The Fool favors curiosity, movement, and enough trust to take the first honest step. Keep your senses awake, but do not demand certainty before allowing yourself to begin."
+   },
+   "reversed": {
+    "keywords": [
+     "hesitation",
+     "recklessness",
+     "unreadiness"
+    ],
+    "text": "The impulse to begin may be tangled with fear or poor preparation. Notice whether you are refusing a worthwhile risk or rushing past an obvious warning. Freedom becomes useful when it travels with awareness rather than denial."
+   }
+  },
+  {
+   "id": "major_01_the_magician",
+   "name": "The Magician",
+   "arcana": "major",
+   "suit": null,
+   "rank": "1",
+   "upright": {
+    "keywords": [
+     "will",
+     "skill",
+     "manifestation"
+    ],
+    "text": "The necessary tools are closer than they appear. The Magician asks you to unite intention with practical skill and make a deliberate move. Clear focus matters now: scattered effort will accomplish less than one action chosen and carried through."
+   },
+   "reversed": {
+    "keywords": [
+     "misdirection",
+     "unused ability",
+     "manipulation"
+    ],
+    "text": "Ability is present, but it may be unfocused, withheld, or used to control appearances. Examine the difference between persuasion and manipulation, and between preparation and avoidance. Bring your stated intention back into agreement with your actions."
+   }
+  },
+  {
+   "id": "major_02_the_high_priestess",
+   "name": "The High Priestess",
+   "arcana": "major",
+   "suit": null,
+   "rank": "2",
+   "upright": {
+    "keywords": [
+     "intuition",
+     "stillness",
+     "hidden knowledge"
+    ],
+    "text": "Not everything needs to be forced into speech or immediate action. The High Priestess invites patient attention to dreams, patterns, and the knowledge beneath your first explanation. Allow silence to reveal what urgency has been covering."
+   },
+   "reversed": {
+    "keywords": [
+     "disconnection",
+     "secrecy",
+     "ignored intuition"
+    ],
+    "text": "A quiet inner warning may be getting lost beneath noise, secrecy, or another person's certainty. Pause before seeking one more outside answer. What you already sense deserves examination, even if it is inconvenient or incomplete."
+   }
+  },
+  {
+   "id": "major_03_the_empress",
+   "name": "The Empress",
+   "arcana": "major",
+   "suit": null,
+   "rank": "3",
+   "upright": {
+    "keywords": [
+     "nurture",
+     "abundance",
+     "creation"
+    ],
+    "text": "Growth is supported through care, patience, and attention to the conditions around it. The Empress favors making, tending, and receiving pleasure without apology. Give nourishment to what you genuinely want to see become alive."
+   },
+   "reversed": {
+    "keywords": [
+     "depletion",
+     "overgiving",
+     "blocked creation"
+    ],
+    "text": "Care may be flowing outward while your own reserves go unattended. The Empress reversed asks where generosity has become depletion or where perfection has stopped creation. Restore the conditions that let you make and receive freely."
+   }
+  },
+  {
+   "id": "major_04_the_emperor",
+   "name": "The Emperor",
+   "arcana": "major",
+   "suit": null,
+   "rank": "4",
+   "upright": {
+    "keywords": [
+     "structure",
+     "authority",
+     "stability"
+    ],
+    "text": "A clear boundary or durable structure can turn intention into something dependable. The Emperor favors responsibility, planning, and calm leadership. Establish what is yours to govern, then act consistently rather than trying to control everything."
+   },
+   "reversed": {
+    "keywords": [
+     "rigidity",
+     "domination",
+     "unstable control"
+    ],
+    "text": "Structure may have hardened into control, or authority may be present without responsibility. Consider where inflexibility is creating the disorder it claims to prevent. Real stability can adapt without surrendering its essential boundary."
+   }
+  },
+  {
+   "id": "major_05_the_hierophant",
+   "name": "The Hierophant",
+   "arcana": "major",
+   "suit": null,
+   "rank": "5",
+   "upright": {
+    "keywords": [
+     "tradition",
+     "teaching",
+     "shared values"
+    ],
+    "text": "A tradition, teacher, or established practice may offer useful form for what you are learning. Receive its wisdom without surrendering discernment. The question is not merely what others believe, but which values you are willing to embody."
+   },
+   "reversed": {
+    "keywords": [
+     "conformity",
+     "questioning",
+     "private belief"
+    ],
+    "text": "An inherited rule may no longer fit the life you are actually living. Examine it before either obeying or rejecting it automatically. A more personal belief can emerge when rebellion becomes thoughtful rather than purely reactive."
+   }
+  },
+  {
+   "id": "major_06_the_lovers",
+   "name": "The Lovers",
+   "arcana": "major",
+   "suit": null,
+   "rank": "6",
+   "upright": {
+    "keywords": [
+     "choice",
+     "union",
+     "alignment"
+    ],
+    "text": "A meaningful choice asks for agreement between desire, values, and action. The Lovers can describe intimacy, but its deeper question is alignment: can you meet another person or path honestly without abandoning yourself?"
+   },
+   "reversed": {
+    "keywords": [
+     "disharmony",
+     "divided values",
+     "avoidance"
+    ],
+    "text": "A bond or decision may be strained by values that have drifted apart. Avoid smoothing over the difference merely to preserve appearances. Honest recognition of the divide is the first chance to repair it or choose differently."
+   }
+  },
+  {
+   "id": "major_07_the_chariot",
+   "name": "The Chariot",
+   "arcana": "major",
+   "suit": null,
+   "rank": "7",
+   "upright": {
+    "keywords": [
+     "direction",
+     "resolve",
+     "momentum"
+    ],
+    "text": "Conflicting forces can be directed when purpose is clear. The Chariot favors disciplined movement and a firm decision about where you are going. Progress comes from guiding your energy, not from pretending the tension has disappeared."
+   },
+   "reversed": {
+    "keywords": [
+     "loss of direction",
+     "force",
+     "scattered effort"
+    ],
+    "text": "Momentum may be turning into strain because the destination is unclear. Pushing harder will not unite forces aimed in opposite directions. Stop long enough to choose a course before speed carries you somewhere unintended."
+   }
+  },
+  {
+   "id": "major_08_strength",
+   "name": "Strength",
+   "arcana": "major",
+   "suit": null,
+   "rank": "8",
+   "upright": {
+    "keywords": [
+     "courage",
+     "patience",
+     "gentle power"
+    ],
+    "text": "The power available now is steady rather than forceful. Strength asks for courage that can remain present with fear, anger, or vulnerability without being ruled by them. A patient hand may accomplish what pressure cannot."
+   },
+   "reversed": {
+    "keywords": [
+     "self-doubt",
+     "suppression",
+     "raw emotion"
+    ],
+    "text": "Confidence may be weakened by harsh self-judgment or by feelings held down too long. Do not confuse gentleness with weakness. Meet the unsettled part directly and offer it direction instead of either indulging or punishing it."
+   }
+  },
+  {
+   "id": "major_09_the_hermit",
+   "name": "The Hermit",
+   "arcana": "major",
+   "suit": null,
+   "rank": "9",
+   "upright": {
+    "keywords": [
+     "solitude",
+     "reflection",
+     "inner guidance"
+    ],
+    "text": "Deliberate solitude may help you hear what ordinary noise has obscured. The Hermit favors patient reflection, careful searching, and guidance earned through experience. Withdraw with a purpose, and carry the light back when you return."
+   },
+   "reversed": {
+    "keywords": [
+     "isolation",
+     "avoidance",
+     "withdrawal"
+    ],
+    "text": "Isolation may have stopped being restorative and begun preventing a needed connection. Consider whether reflection has become avoidance, or whether you are waiting to feel completely certain before allowing yourself to rejoin the world."
+   }
+  },
+  {
+   "id": "major_10_wheel_of_fortune",
+   "name": "Wheel of Fortune",
+   "arcana": "major",
+   "suit": null,
+   "rank": "10",
+   "upright": {
+    "keywords": [
+     "change",
+     "cycles",
+     "turning point"
+    ],
+    "text": "Conditions are changing, and a familiar cycle may be reaching its turning point. The Wheel favors responsiveness rather than total control. Notice what is arriving, what is passing, and where a timely choice can meet the movement."
+   },
+   "reversed": {
+    "keywords": [
+     "resistance",
+     "repeating cycle",
+     "delay"
+    ],
+    "text": "A cycle may be repeating because its lesson or pattern has not been fully recognized. Delay does not necessarily mean permanent failure. Identify what remains within your influence, and stop spending strength on what is already turning away."
+   }
+  },
+  {
+   "id": "major_11_justice",
+   "name": "Justice",
+   "arcana": "major",
+   "suit": null,
+   "rank": "11",
+   "upright": {
+    "keywords": [
+     "truth",
+     "accountability",
+     "balance"
+    ],
+    "text": "Clarity comes from looking at actions and consequences without convenient distortion. Justice asks for honesty, proportion, and responsibility. Make the decision you could defend after emotion settles and all relevant voices have been heard."
+   },
+   "reversed": {
+    "keywords": [
+     "denial",
+     "unfairness",
+     "avoided consequence"
+    ],
+    "text": "Something may be out of balance because responsibility is being displaced or an uncomfortable fact is being minimized. Before demanding a verdict, examine the standard being used and whether it is applied equally to everyone involved."
+   }
+  },
+  {
+   "id": "major_12_the_hanged_man",
+   "name": "The Hanged Man",
+   "arcana": "major",
+   "suit": null,
+   "rank": "12",
+   "upright": {
+    "keywords": [
+     "suspension",
+     "surrender",
+     "new perspective"
+    ],
+    "text": "Forward motion may require a willing pause. The Hanged Man invites you to release the angle from which the problem has always been viewed. What looks like delay can become a useful suspension when it opens another perspective."
+   },
+   "reversed": {
+    "keywords": [
+     "stalling",
+     "martyrdom",
+     "refusal to release"
+    ],
+    "text": "A pause may have become indefinite because surrender feels like defeat. Notice whether sacrifice is serving a real purpose or preserving an identity built around waiting. Movement begins when you release what no longer changes the situation."
+   }
+  },
+  {
+   "id": "major_13_death",
+   "name": "Death",
+   "arcana": "major",
+   "suit": null,
+   "rank": "13",
+   "upright": {
+    "keywords": [
+     "ending",
+     "transition",
+     "release"
+    ],
+    "text": "A form, role, or chapter has reached an ending that makes transformation possible. Death rarely asks for literal prediction; it asks what must be released so life can reorganize. Grieve honestly, then leave room for what follows."
+   },
+   "reversed": {
+    "keywords": [
+     "resistance",
+     "stagnation",
+     "unfinished ending"
+    ],
+    "text": "An ending may be prolonged because part of you is still bargaining with what has already changed. Resistance can preserve familiarity, but it cannot restore the former shape. Name what is over and choose how to carry its meaning forward."
+   }
+  },
+  {
+   "id": "major_14_temperance",
+   "name": "Temperance",
+   "arcana": "major",
+   "suit": null,
+   "rank": "14",
+   "upright": {
+    "keywords": [
+     "integration",
+     "moderation",
+     "healing"
+    ],
+    "text": "Different elements can be combined without either one disappearing. Temperance favors measured adjustment, patient healing, and a sustainable middle path. Small corrections made consistently may be more powerful than one dramatic gesture."
+   },
+   "reversed": {
+    "keywords": [
+     "excess",
+     "imbalance",
+     "poor mixture"
+    ],
+    "text": "Something is being combined in a proportion that cannot hold. Look for excess, depletion, or attempts to force harmony before the ingredients are ready. Rebalance through specific changes rather than vague promises of moderation."
+   }
+  },
+  {
+   "id": "major_15_the_devil",
+   "name": "The Devil",
+   "arcana": "major",
+   "suit": null,
+   "rank": "15",
+   "upright": {
+    "keywords": [
+     "attachment",
+     "compulsion",
+     "shadow"
+    ],
+    "text": "An attachment may be exercising more power because it remains unnamed. The Devil reveals bargains made with fear, appetite, shame, or convenience. Look directly at the chain; recognizing how it is fastened is the beginning of choice."
+   },
+   "reversed": {
+    "keywords": [
+     "release",
+     "exposure",
+     "reclaimed choice"
+    ],
+    "text": "A binding pattern is becoming visible enough to challenge. Release may be uneven, but awareness has already weakened the illusion that no choice exists. Remove one source of secrecy or reinforcement and let that practical act begin the change."
+   }
+  },
+  {
+   "id": "major_16_the_tower",
+   "name": "The Tower",
+   "arcana": "major",
+   "suit": null,
+   "rank": "16",
+   "upright": {
+    "keywords": [
+     "disruption",
+     "revelation",
+     "collapse"
+    ],
+    "text": "A structure built on an unstable truth may no longer be able to hold its shape. The Tower is disruptive, but it also exposes what could not be repaired through appearances alone. Protect what matters and let false certainty fall."
+   },
+   "reversed": {
+    "keywords": [
+     "avoided upheaval",
+     "internal rupture",
+     "delayed truth"
+    ],
+    "text": "You may sense a necessary disruption and be spending great energy postponing it. Not every collapse must be dramatic; some can become deliberate dismantling. Address the unstable part while you still have room to choose the manner of change."
+   }
+  },
+  {
+   "id": "major_17_the_star",
+   "name": "The Star",
+   "arcana": "major",
+   "suit": null,
+   "rank": "17",
+   "upright": {
+    "keywords": [
+     "hope",
+     "renewal",
+     "openness"
+    ],
+    "text": "After difficulty, a quieter form of hope is becoming available. The Star favors honesty, replenishment, and trust rebuilt through small evidence. Let yourself imagine a future without demanding that hope guarantee every detail."
+   },
+   "reversed": {
+    "keywords": [
+     "discouragement",
+     "disconnection",
+     "dimmed hope"
+    ],
+    "text": "Hope may feel inaccessible because exhaustion has narrowed what you can see. Do not require yourself to feel inspired. Begin with one source of replenishment or one credible possibility, and allow confidence to return through contact rather than command."
+   }
+  },
+  {
+   "id": "major_18_the_moon",
+   "name": "The Moon",
+   "arcana": "major",
+   "suit": null,
+   "rank": "18",
+   "upright": {
+    "keywords": [
+     "uncertainty",
+     "dreams",
+     "hidden influence"
+    ],
+    "text": "The path is visible only in fragments, and instinct may be speaking through image, fear, or dream. The Moon advises slow movement and careful observation. Treat impressions as information to examine, not facts that require immediate obedience."
+   },
+   "reversed": {
+    "keywords": [
+     "clarity emerging",
+     "misinterpretation",
+     "released fear"
+    ],
+    "text": "Confusion may be beginning to thin, although some distorted impressions remain. Test what you feared against what is actually present. Clarity grows when intuition and evidence are allowed to correct one another."
+   }
+  },
+  {
+   "id": "major_19_the_sun",
+   "name": "The Sun",
+   "arcana": "major",
+   "suit": null,
+   "rank": "19",
+   "upright": {
+    "keywords": [
+     "vitality",
+     "clarity",
+     "joy"
+    ],
+    "text": "Something can be seen and enjoyed without being made more complicated. The Sun favors openness, vitality, and the confidence that follows clear understanding. Share the warmth available now and let success be acknowledged rather than immediately discounted."
+   },
+   "reversed": {
+    "keywords": [
+     "muted joy",
+     "overconfidence",
+     "delayed clarity"
+    ],
+    "text": "Light is present, but it may be obscured by unrealistic expectations or an inability to receive what is good. Adjust the scale of the celebration rather than declaring it false. A smaller, honest success still deserves recognition."
+   }
+  },
+  {
+   "id": "major_20_judgement",
+   "name": "Judgement",
+   "arcana": "major",
+   "suit": null,
+   "rank": "20",
+   "upright": {
+    "keywords": [
+     "reckoning",
+     "awakening",
+     "calling"
+    ],
+    "text": "A clear assessment of the past can become a summons rather than a sentence. Judgement asks you to recognize what has changed and respond from that knowledge. Accept responsibility, release the exhausted version of the story, and answer what calls now."
+   },
+   "reversed": {
+    "keywords": [
+     "self-condemnation",
+     "avoidance",
+     "unanswered call"
+    ],
+    "text": "Harsh self-judgment or fear of being judged may be preventing an honest reckoning. Accountability does not require permanent condemnation. Hear what the past is asking you to change, then let action speak more loudly than repeated punishment."
+   }
+  },
+  {
+   "id": "major_21_the_world",
+   "name": "The World",
+   "arcana": "major",
+   "suit": null,
+   "rank": "21",
+   "upright": {
+    "keywords": [
+     "completion",
+     "integration",
+     "wholeness"
+    ],
+    "text": "A cycle is reaching genuine completion, allowing its many parts to be understood as a whole. The World favors acknowledgment, integration, and arrival. Mark what has been completed before immediately turning toward the next horizon."
+   },
+   "reversed": {
+    "keywords": [
+     "incompletion",
+     "loose ends",
+     "delayed arrival"
+    ],
+    "text": "The end is near, but one unfinished element continues to claim attention. Identify whether it needs real completion or simply your permission to be imperfect. Closure may depend on a final practical act rather than another round of reflection."
+   }
+  },
+  {
+   "id": "wands_01_ace",
+   "name": "Ace of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Ace",
+   "upright": {
+    "keywords": [
+     "inspiration",
+     "initiative",
+     "creative spark"
+    ],
+    "text": "A fresh current of energy is asking for expression. The Ace of Wands favors beginning while enthusiasm is alive, even if the complete plan has not yet formed. Give the spark a practical first action."
+   },
+   "reversed": {
+    "keywords": [
+     "delay",
+     "blocked energy",
+     "false start"
+    ],
+    "text": "The impulse is present, but its direction or timing may be unclear. Avoid forcing excitement that is not ready. Remove one obstruction, refine the intention, and see whether genuine energy returns."
+   }
+  },
+  {
+   "id": "wands_02_two",
+   "name": "Two of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Two",
+   "upright": {
+    "keywords": [
+     "planning",
+     "choice",
+     "expanded horizon"
+    ],
+    "text": "A wider possibility can now be considered from a position of relative stability. The Two of Wands asks you to choose a direction and accept that planning becomes meaningful only when it eventually leads beyond the familiar."
+   },
+   "reversed": {
+    "keywords": [
+     "fear of change",
+     "poor planning",
+     "narrow vision"
+    ],
+    "text": "The safer option may be exerting too much influence, or a plan may lack the detail needed to travel. Name the actual risk, then distinguish reasonable preparation from a refusal to leave familiar ground."
+   }
+  },
+  {
+   "id": "wands_03_three",
+   "name": "Three of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Three",
+   "upright": {
+    "keywords": [
+     "expansion",
+     "foresight",
+     "progress"
+    ],
+    "text": "Earlier effort is beginning to create a larger field of possibility. The Three of Wands favors long-range thinking, useful collaboration, and confidence that can wait for results without becoming passive."
+   },
+   "reversed": {
+    "keywords": [
+     "setback",
+     "limited growth",
+     "scattered plans"
+    ],
+    "text": "Expansion may be slowed by weak coordination, unrealistic expectations, or a horizon defined too narrowly. Review what the first effort actually taught before committing more energy to the same approach."
+   }
+  },
+  {
+   "id": "wands_04_four",
+   "name": "Four of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Four",
+   "upright": {
+    "keywords": [
+     "celebration",
+     "belonging",
+     "stable foundation"
+    ],
+    "text": "A foundation has become strong enough to support joy, gathering, or recognition. The Four of Wands invites you to mark progress with others and appreciate the place or community that helps effort become sustainable."
+   },
+   "reversed": {
+    "keywords": [
+     "instability",
+     "private milestone",
+     "strained belonging"
+    ],
+    "text": "A celebration may feel incomplete, or tension beneath the surface may make belonging uncertain. Honor what has been achieved without ignoring the repair still needed in the foundation or community."
+   }
+  },
+  {
+   "id": "wands_05_five",
+   "name": "Five of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Five",
+   "upright": {
+    "keywords": [
+     "competition",
+     "friction",
+     "testing"
+    ],
+    "text": "Different ambitions are colliding, creating noise as well as useful pressure. The Five of Wands asks whether conflict is sharpening the work or merely consuming attention. Establish a fair arena and a shared objective."
+   },
+   "reversed": {
+    "keywords": [
+     "avoided conflict",
+     "inner tension",
+     "resolution"
+    ],
+    "text": "Open friction may be subsiding, but the underlying disagreement still needs a name. Peace created by avoidance remains fragile. Resolve the essential difference without continuing every unnecessary contest."
+   }
+  },
+  {
+   "id": "wands_06_six",
+   "name": "Six of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Six",
+   "upright": {
+    "keywords": [
+     "recognition",
+     "victory",
+     "confidence"
+    ],
+    "text": "Effort is receiving visible acknowledgment. The Six of Wands supports confidence and leadership, while reminding you that recognition is a moment to share credit and strengthen purpose rather than depend entirely on applause."
+   },
+   "reversed": {
+    "keywords": [
+     "self-doubt",
+     "unrecognized effort",
+     "empty praise"
+    ],
+    "text": "Recognition may be absent, delayed, or less satisfying than expected. Separate the real value of the accomplishment from its public response. Confidence rebuilt internally will be steadier than either praise or criticism."
+   }
+  },
+  {
+   "id": "wands_07_seven",
+   "name": "Seven of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Seven",
+   "upright": {
+    "keywords": [
+     "defense",
+     "conviction",
+     "perseverance"
+    ],
+    "text": "A position worth holding may now require effort and clear boundaries. The Seven of Wands favors standing firm without treating every question as an attack. Protect the essential ground and release the rest."
+   },
+   "reversed": {
+    "keywords": [
+     "overwhelm",
+     "defensiveness",
+     "giving ground"
+    ],
+    "text": "Constant defense may be exhausting your ability to judge what truly matters. Some pressure requires resistance; some requires a new position. Stop fighting on every front and choose the boundary that deserves your strength."
+   }
+  },
+  {
+   "id": "wands_08_eight",
+   "name": "Eight of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Eight",
+   "upright": {
+    "keywords": [
+     "momentum",
+     "message",
+     "rapid movement"
+    ],
+    "text": "Events are accelerating and previously delayed energy can travel quickly. The Eight of Wands favors direct communication and timely action. Move with the opening, but keep the destination visible as speed increases."
+   },
+   "reversed": {
+    "keywords": [
+     "delay",
+     "miscommunication",
+     "rushed action"
+    ],
+    "text": "Speed may be producing crossed messages or movement without coordination. Pause long enough to confirm the direction and the recipient. A short correction now can prevent a much longer detour."
+   }
+  },
+  {
+   "id": "wands_09_nine",
+   "name": "Nine of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Nine",
+   "upright": {
+    "keywords": [
+     "resilience",
+     "boundary",
+     "last effort"
+    ],
+    "text": "Experience has made you cautious, but it has also prepared you to continue. The Nine of Wands honors endurance while asking for intelligent boundaries. Guard the work without assuming every approach carries the old danger."
+   },
+   "reversed": {
+    "keywords": [
+     "exhaustion",
+     "paranoia",
+     "weakened boundary"
+    ],
+    "text": "Long vigilance may have become depletion or expectation of another injury. Rest is not surrender. Reassess which defenses still protect you and which now keep support, information, or recovery outside."
+   }
+  },
+  {
+   "id": "wands_10_ten",
+   "name": "Ten of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Ten",
+   "upright": {
+    "keywords": [
+     "burden",
+     "responsibility",
+     "completion"
+    ],
+    "text": "A goal is near, but too much weight may have accumulated around it. The Ten of Wands asks you to distinguish necessary responsibility from burdens accepted through habit, pride, or difficulty asking for help."
+   },
+   "reversed": {
+    "keywords": [
+     "release",
+     "collapse",
+     "delegation"
+    ],
+    "text": "The load can no longer be carried in the same way. Release may come through delegation, simplification, or an involuntary stop. Put down what was never truly yours before strength is spent completely."
+   }
+  },
+  {
+   "id": "wands_11_page",
+   "name": "Page of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Page",
+   "upright": {
+    "keywords": [
+     "discovery",
+     "enthusiasm",
+     "new message"
+    ],
+    "text": "Curiosity is bringing news, an experiment, or an unfamiliar direction. The Page of Wands encourages exploration without requiring instant mastery. Follow what feels alive and learn through contact rather than speculation."
+   },
+   "reversed": {
+    "keywords": [
+     "restlessness",
+     "immaturity",
+     "unfinished idea"
+    ],
+    "text": "Excitement may be moving from idea to idea without remaining long enough to learn. Choose one experiment small enough to finish. Experience will clarify whether the inspiration is genuine or merely distracting."
+   }
+  },
+  {
+   "id": "wands_12_knight",
+   "name": "Knight of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Knight",
+   "upright": {
+    "keywords": [
+     "adventure",
+     "bold pursuit",
+     "charisma"
+    ],
+    "text": "Energy wants movement, challenge, and a destination worthy of enthusiasm. The Knight of Wands favors courageous pursuit, provided passion remains answerable to consequences and does not abandon everything once novelty fades."
+   },
+   "reversed": {
+    "keywords": [
+     "impulsiveness",
+     "anger",
+     "unstable pursuit"
+    ],
+    "text": "Action may be outrunning judgment, turning confidence into volatility. Slow the first reaction and ask what must remain after the excitement passes. Direction matters more than dramatic acceleration."
+   }
+  },
+  {
+   "id": "wands_13_queen",
+   "name": "Queen of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "Queen",
+   "upright": {
+    "keywords": [
+     "confidence",
+     "warmth",
+     "creative authority"
+    ],
+    "text": "Visible confidence can make room for both personal expression and the courage of others. The Queen of Wands favors generous leadership, creative independence, and comfort with being seen as you are."
+   },
+   "reversed": {
+    "keywords": [
+     "jealousy",
+     "insecurity",
+     "diminished confidence"
+    ],
+    "text": "Comparison or hidden insecurity may be distorting an otherwise powerful presence. Return attention to your own source of vitality. Confidence restored through practice needs less reassurance and creates less competition."
+   }
+  },
+  {
+   "id": "wands_14_king",
+   "name": "King of Wands",
+   "arcana": "minor",
+   "suit": "wands",
+   "rank": "King",
+   "upright": {
+    "keywords": [
+     "vision",
+     "leadership",
+     "enterprise"
+    ],
+    "text": "A broad vision now needs leadership capable of inspiring action without controlling every detail. The King of Wands favors initiative, delegation, and decisions guided by purpose larger than personal recognition."
+   },
+   "reversed": {
+    "keywords": [
+     "arrogance",
+     "domination",
+     "unfocused vision"
+    ],
+    "text": "Vision may be serving ego, or strong direction may have become refusal to listen. Leadership loses power when others become props. Reconnect authority with accountability and make space for informed challenge."
+   }
+  },
+  {
+   "id": "cups_01_ace",
+   "name": "Ace of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Ace",
+   "upright": {
+    "keywords": [
+     "emotional opening",
+     "compassion",
+     "renewal"
+    ],
+    "text": "A new emotional current is available through affection, creativity, or spiritual receptivity. The Ace of Cups invites you to receive before trying to define everything. Let sincerity create the first opening."
+   },
+   "reversed": {
+    "keywords": [
+     "blocked feeling",
+     "depletion",
+     "withheld affection"
+    ],
+    "text": "Emotion may be contained so tightly that it cannot nourish you or reach another person. Attend to what has been withheld. Replenishment begins by acknowledging the feeling without demanding that it immediately become action."
+   }
+  },
+  {
+   "id": "cups_02_two",
+   "name": "Two of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Two",
+   "upright": {
+    "keywords": [
+     "partnership",
+     "mutuality",
+     "connection"
+    ],
+    "text": "A meeting based on reciprocity can deepen through honest exchange. The Two of Cups favors partnership in which both sides remain visible. Offer what you hope to receive and notice whether the response is mutual."
+   },
+   "reversed": {
+    "keywords": [
+     "disconnection",
+     "imbalance",
+     "broken agreement"
+    ],
+    "text": "A relationship or agreement may be losing reciprocity. Attraction alone cannot repair unequal effort or unspoken resentment. Name the imbalance clearly and determine whether both sides are willing to meet again."
+   }
+  },
+  {
+   "id": "cups_03_three",
+   "name": "Three of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Three",
+   "upright": {
+    "keywords": [
+     "friendship",
+     "celebration",
+     "shared joy"
+    ],
+    "text": "Connection grows through celebration, friendship, and the relief of being witnessed by supportive people. The Three of Cups encourages shared pleasure and creative community. Let joy become something exchanged rather than privately rationed."
+   },
+   "reversed": {
+    "keywords": [
+     "exclusion",
+     "overindulgence",
+     "social strain"
+    ],
+    "text": "A social circle may feel draining, performative, or closed to someone who needs inclusion. Examine whether celebration has become avoidance. Choose company that allows honesty as well as pleasure."
+   }
+  },
+  {
+   "id": "cups_04_four",
+   "name": "Four of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Four",
+   "upright": {
+    "keywords": [
+     "withdrawal",
+     "contemplation",
+     "missed offer"
+    ],
+    "text": "Attention has turned inward, perhaps so completely that a real opportunity is difficult to recognize. The Four of Cups allows reflection but warns against treating every offer as repetition of an old disappointment."
+   },
+   "reversed": {
+    "keywords": [
+     "renewed interest",
+     "restlessness",
+     "returning awareness"
+    ],
+    "text": "A period of emotional withdrawal may be loosening. New interest can return gradually rather than dramatically. Look again at what was previously dismissed and decide from the present, not from stale disappointment."
+   }
+  },
+  {
+   "id": "cups_05_five",
+   "name": "Five of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Five",
+   "upright": {
+    "keywords": [
+     "grief",
+     "regret",
+     "partial loss"
+    ],
+    "text": "Loss deserves honest attention, but it is not the whole landscape. The Five of Cups asks you to grieve what cannot be restored while slowly noticing what remains available for care, repair, or continuation."
+   },
+   "reversed": {
+    "keywords": [
+     "acceptance",
+     "forgiveness",
+     "recovery"
+    ],
+    "text": "Grief or regret may be changing shape enough for life to move around it. Forgiveness does not erase consequence. It releases the demand that the past become different before the future can continue."
+   }
+  },
+  {
+   "id": "cups_06_six",
+   "name": "Six of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Six",
+   "upright": {
+    "keywords": [
+     "memory",
+     "innocence",
+     "generosity"
+    ],
+    "text": "The past returns through memory, reunion, or a simpler form of kindness. The Six of Cups invites warmth without idealizing what came before. Receive the gift of memory while remaining rooted in present reality."
+   },
+   "reversed": {
+    "keywords": [
+     "living in the past",
+     "lost innocence",
+     "release"
+    ],
+    "text": "Nostalgia may be polishing the past until the present cannot compete. Honor what shaped you without moving back into it. Maturity keeps the tenderness while releasing the old conditions."
+   }
+  },
+  {
+   "id": "cups_07_seven",
+   "name": "Seven of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Seven",
+   "upright": {
+    "keywords": [
+     "choices",
+     "fantasy",
+     "projection"
+    ],
+    "text": "Many possibilities are competing for emotional attention, and not all are equally real. The Seven of Cups asks for discernment between imagination that reveals desire and fantasy that prevents a grounded choice."
+   },
+   "reversed": {
+    "keywords": [
+     "clarity",
+     "overwhelm",
+     "chosen focus"
+    ],
+    "text": "The field of possibilities is narrowing, either through clarity or exhaustion. Choose according to values and evidence rather than intensity alone. One grounded commitment can dissolve much of the confusion."
+   }
+  },
+  {
+   "id": "cups_08_eight",
+   "name": "Eight of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Eight",
+   "upright": {
+    "keywords": [
+     "departure",
+     "search",
+     "emotional truth"
+    ],
+    "text": "Something once meaningful may no longer answer the deeper need beneath it. The Eight of Cups favors leaving with awareness rather than contempt. Seek what is missing without denying what the earlier path gave you."
+   },
+   "reversed": {
+    "keywords": [
+     "fear of leaving",
+     "return",
+     "aimless withdrawal"
+    ],
+    "text": "You may be circling an ending without deciding whether to leave or return. Avoid movement performed only to escape discomfort. Identify what would make staying honest and what would make departure purposeful."
+   }
+  },
+  {
+   "id": "cups_09_nine",
+   "name": "Nine of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Nine",
+   "upright": {
+    "keywords": [
+     "satisfaction",
+     "pleasure",
+     "wish fulfilled"
+    ],
+    "text": "A desire can be enjoyed in the form it has actually taken. The Nine of Cups welcomes pleasure, gratitude, and earned satisfaction. Receive the good without making it prove that every need is permanently solved."
+   },
+   "reversed": {
+    "keywords": [
+     "dissatisfaction",
+     "excess",
+     "hollow wish"
+    ],
+    "text": "Getting what was wanted may not have answered the need beneath it. Examine whether pleasure has become compensation or performance. A more honest wish may emerge when appearances stop defining fulfillment."
+   }
+  },
+  {
+   "id": "cups_10_ten",
+   "name": "Ten of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Ten",
+   "upright": {
+    "keywords": [
+     "harmony",
+     "shared fulfillment",
+     "emotional home"
+    ],
+    "text": "Emotional well-being is strengthened through belonging, shared values, and relationships able to hold joy. The Ten of Cups invites appreciation for the bonds that make happiness more durable than a private mood."
+   },
+   "reversed": {
+    "keywords": [
+     "family strain",
+     "false harmony",
+     "misaligned values"
+    ],
+    "text": "An image of perfect harmony may be concealing different needs or unresolved strain. Belonging cannot be maintained through silence alone. Make room for the conversation that allows connection to become real again."
+   }
+  },
+  {
+   "id": "cups_11_page",
+   "name": "Page of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Page",
+   "upright": {
+    "keywords": [
+     "sensitivity",
+     "surprise",
+     "creative message"
+    ],
+    "text": "A tender message, unexpected feeling, or imaginative invitation asks for curiosity. The Page of Cups favors emotional openness without embarrassment. Let wonder offer information that analysis alone might overlook."
+   },
+   "reversed": {
+    "keywords": [
+     "emotional immaturity",
+     "escapism",
+     "blocked creativity"
+    ],
+    "text": "Sensitivity may be turning into avoidance, fantasy, or dependence on others to regulate every feeling. Give imagination a container. Honest expression becomes stronger when it can tolerate a grounded response."
+   }
+  },
+  {
+   "id": "cups_12_knight",
+   "name": "Knight of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Knight",
+   "upright": {
+    "keywords": [
+     "romance",
+     "invitation",
+     "idealism"
+    ],
+    "text": "Feeling is becoming an offer, pursuit, or creative gesture. The Knight of Cups encourages sincerity and beauty, while asking whether the ideal can remain present when ordinary reality enters the relationship."
+   },
+   "reversed": {
+    "keywords": [
+     "moodiness",
+     "illusion",
+     "empty promise"
+    ],
+    "text": "A beautiful offer may lack the structure to become dependable, or mood may be steering commitment. Listen to the feeling without confusing intensity with reliability. Ask what action supports the promise."
+   }
+  },
+  {
+   "id": "cups_13_queen",
+   "name": "Queen of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "Queen",
+   "upright": {
+    "keywords": [
+     "empathy",
+     "intuition",
+     "emotional depth"
+    ],
+    "text": "Deep feeling can become wisdom when it is held without being allowed to flood every boundary. The Queen of Cups favors empathy, intuitive listening, and care that includes the self as well as others."
+   },
+   "reversed": {
+    "keywords": [
+     "emotional overwhelm",
+     "dependency",
+     "poor boundaries"
+    ],
+    "text": "Empathy may have become absorption, leaving little distinction between your needs and another person's state. Restore the boundary that makes compassion sustainable. You can care without carrying everything."
+   }
+  },
+  {
+   "id": "cups_14_king",
+   "name": "King of Cups",
+   "arcana": "minor",
+   "suit": "cups",
+   "rank": "King",
+   "upright": {
+    "keywords": [
+     "emotional balance",
+     "diplomacy",
+     "steady compassion"
+    ],
+    "text": "Strong feeling can be acknowledged without surrendering judgment. The King of Cups favors calm emotional leadership, diplomacy, and compassion expressed through reliable action rather than dramatic display."
+   },
+   "reversed": {
+    "keywords": [
+     "emotional control",
+     "volatility",
+     "withheld feeling"
+    ],
+    "text": "Composure may be concealing manipulation, resentment, or emotion denied until it becomes volatile. Honest regulation is different from suppression. Name the feeling and take responsibility for how it is expressed."
+   }
+  },
+  {
+   "id": "swords_01_ace",
+   "name": "Ace of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Ace",
+   "upright": {
+    "keywords": [
+     "clarity",
+     "truth",
+     "decisive thought"
+    ],
+    "text": "A clear idea or necessary truth can cut through confusion. The Ace of Swords favors direct language, intellectual honesty, and a decision grounded in what is actually known rather than what is merely comfortable."
+   },
+   "reversed": {
+    "keywords": [
+     "confusion",
+     "misinformation",
+     "misused intellect"
+    ],
+    "text": "Thought may be clouded by incomplete information, hidden assumptions, or language used to obscure rather than reveal. Delay the verdict until terms are defined and the evidence has been checked."
+   }
+  },
+  {
+   "id": "swords_02_two",
+   "name": "Two of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Two",
+   "upright": {
+    "keywords": [
+     "stalemate",
+     "difficult choice",
+     "guarded peace"
+    ],
+    "text": "A decision is being held in suspension because each option carries a cost. The Two of Swords asks for enough quiet to recognize the real conflict, followed by a choice that accepts imperfect information."
+   },
+   "reversed": {
+    "keywords": [
+     "indecision",
+     "overload",
+     "truth emerging"
+    ],
+    "text": "Avoidance may no longer be keeping the conflict contained. Too much information or fear of consequence can paralyze judgment. Identify the deciding value and allow it to reduce the noise."
+   }
+  },
+  {
+   "id": "swords_03_three",
+   "name": "Three of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Three",
+   "upright": {
+    "keywords": [
+     "heartbreak",
+     "painful truth",
+     "separation"
+    ],
+    "text": "A painful truth needs acknowledgment rather than immediate transformation into a lesson. The Three of Swords permits grief, disappointment, and clear recognition. Healing begins after the wound is named accurately."
+   },
+   "reversed": {
+    "keywords": [
+     "recovery",
+     "lingering grief",
+     "release"
+    ],
+    "text": "Pain may be loosening, though its echo still affects the present. Recovery does not require forgetting. Let the experience become integrated knowledge instead of a blade repeatedly turned inward."
+   }
+  },
+  {
+   "id": "swords_04_four",
+   "name": "Four of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Four",
+   "upright": {
+    "keywords": [
+     "rest",
+     "retreat",
+     "mental recovery"
+    ],
+    "text": "The mind needs quiet before it can make another useful decision. The Four of Swords favors deliberate rest, reduced input, and recovery without guilt. Stillness is part of the work, not its opposite."
+   },
+   "reversed": {
+    "keywords": [
+     "restlessness",
+     "burnout",
+     "return to activity"
+    ],
+    "text": "Rest may have been delayed too long, or withdrawal may now be preventing a necessary return. Notice whether the body asks for recovery or the mind asks for gentle reengagement. Respond to the actual need."
+   }
+  },
+  {
+   "id": "swords_05_five",
+   "name": "Five of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Five",
+   "upright": {
+    "keywords": [
+     "conflict",
+     "hollow victory",
+     "self-interest"
+    ],
+    "text": "A contest may be winnable in a way that damages the larger relationship or purpose. The Five of Swords asks what victory will cost after the argument ends. Choose which conflict deserves continuation."
+   },
+   "reversed": {
+    "keywords": [
+     "reconciliation",
+     "resentment",
+     "making amends"
+    ],
+    "text": "The desire to end conflict is present, but unresolved resentment may complicate repair. Reconciliation requires more than silence. Acknowledge the harm, clarify the boundary, and decide what form of peace is honest."
+   }
+  },
+  {
+   "id": "swords_06_six",
+   "name": "Six of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Six",
+   "upright": {
+    "keywords": [
+     "transition",
+     "departure",
+     "gradual healing"
+    ],
+    "text": "Movement away from difficulty is possible, even if the destination is not yet joyful. The Six of Swords favors a measured transition and the acceptance that some memories travel with you while their weight changes."
+   },
+   "reversed": {
+    "keywords": [
+     "stuck transition",
+     "unfinished business",
+     "return"
+    ],
+    "text": "A crossing may be delayed by unfinished obligations or reluctance to release the familiar pain. Identify what truly must be resolved before leaving and what is simply asking for impossible certainty."
+   }
+  },
+  {
+   "id": "swords_07_seven",
+   "name": "Seven of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Seven",
+   "upright": {
+    "keywords": [
+     "strategy",
+     "secrecy",
+     "independence"
+    ],
+    "text": "A situation may require discretion and intelligent strategy, but secrecy carries its own consequences. The Seven of Swords asks whether independence is protecting necessary space or avoiding an honest reckoning."
+   },
+   "reversed": {
+    "keywords": [
+     "exposure",
+     "self-deception",
+     "confession"
+    ],
+    "text": "A hidden action, motive, or rationalization may be becoming difficult to maintain. Exposure can be chosen before it is forced. Tell the truth first where it changes your own behavior."
+   }
+  },
+  {
+   "id": "swords_08_eight",
+   "name": "Eight of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Eight",
+   "upright": {
+    "keywords": [
+     "restriction",
+     "fear",
+     "limited perspective"
+    ],
+    "text": "The available choices may feel narrower than they actually are because fear is defining the frame. The Eight of Swords asks you to test one assumed limitation and seek another perspective before declaring there is no path."
+   },
+   "reversed": {
+    "keywords": [
+     "release",
+     "new perspective",
+     "reclaimed agency"
+    ],
+    "text": "A restrictive belief is beginning to lose authority. Freedom may arrive first as a small choice rather than a complete escape. Use the opening to gather evidence that another response is possible."
+   }
+  },
+  {
+   "id": "swords_09_nine",
+   "name": "Nine of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Nine",
+   "upright": {
+    "keywords": [
+     "anxiety",
+     "night thoughts",
+     "guilt"
+    ],
+    "text": "Fear may be multiplying in isolation, especially when the mind has no new evidence to process. The Nine of Swords asks for compassionate reality-testing, rest, and support rather than another private trial."
+   },
+   "reversed": {
+    "keywords": [
+     "relief",
+     "deepening anxiety",
+     "facing fear"
+    ],
+    "text": "Anxiety may be starting to release, or it may have become too heavy to hide. In either case, bring the fear into daylight and seek appropriate support. Secrecy gives it unnecessary size."
+   }
+  },
+  {
+   "id": "swords_10_ten",
+   "name": "Ten of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Ten",
+   "upright": {
+    "keywords": [
+     "painful ending",
+     "finality",
+     "rock bottom"
+    ],
+    "text": "A difficult ending has reached the point where denial cannot improve it. The Ten of Swords is severe but final: stop reenacting the conclusion and begin orienting toward what the new morning makes possible."
+   },
+   "reversed": {
+    "keywords": [
+     "survival",
+     "resisting an ending",
+     "slow recovery"
+    ],
+    "text": "The worst may be passing, though recovery remains tender, or an ending may still be resisted after its truth is clear. Protect the healing process from repeated return to the same wound."
+   }
+  },
+  {
+   "id": "swords_11_page",
+   "name": "Page of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Page",
+   "upright": {
+    "keywords": [
+     "curiosity",
+     "vigilance",
+     "new idea"
+    ],
+    "text": "Questions, observation, and a lively mind are opening new information. The Page of Swords favors research and honest inquiry. Stay curious without treating suspicion as proof or speed as understanding."
+   },
+   "reversed": {
+    "keywords": [
+     "gossip",
+     "cynicism",
+     "scattered thought"
+    ],
+    "text": "Information may be circulating without context or responsibility. Resist the thrill of a quick conclusion. Verify the source, examine the motive, and decide whether the message deserves further movement."
+   }
+  },
+  {
+   "id": "swords_12_knight",
+   "name": "Knight of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Knight",
+   "upright": {
+    "keywords": [
+     "direct action",
+     "ambition",
+     "intellectual force"
+    ],
+    "text": "A conclusion wants swift action and direct expression. The Knight of Swords favors courage and momentum, but asks you to keep listening while advancing. Accuracy matters as much as conviction."
+   },
+   "reversed": {
+    "keywords": [
+     "aggression",
+     "recklessness",
+     "harsh words"
+    ],
+    "text": "Certainty may be moving faster than understanding, turning argument into injury. Slow the charge and examine what has been excluded. A forceful truth delivered carelessly can become another distortion."
+   }
+  },
+  {
+   "id": "swords_13_queen",
+   "name": "Queen of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "Queen",
+   "upright": {
+    "keywords": [
+     "discernment",
+     "independence",
+     "clear boundary"
+    ],
+    "text": "Experience has sharpened the ability to recognize both truth and pretense. The Queen of Swords favors direct communication, independent judgment, and boundaries made clear without unnecessary cruelty."
+   },
+   "reversed": {
+    "keywords": [
+     "bitterness",
+     "cold judgment",
+     "rigidity"
+    ],
+    "text": "Discernment may have hardened into suspicion or a boundary into punishment. Pain can explain sharpness without making every conclusion accurate. Allow new evidence to reach the judgment."
+   }
+  },
+  {
+   "id": "swords_14_king",
+   "name": "King of Swords",
+   "arcana": "minor",
+   "suit": "swords",
+   "rank": "King",
+   "upright": {
+    "keywords": [
+     "reason",
+     "authority",
+     "ethical judgment"
+    ],
+    "text": "A decision calls for disciplined thought, fair standards, and authority answerable to principle. The King of Swords favors clear reasoning and language that makes expectations understandable to everyone affected."
+   },
+   "reversed": {
+    "keywords": [
+     "misused authority",
+     "cruelty",
+     "intellectual control"
+    ],
+    "text": "Reason may be used to dominate, rationalize, or conceal a conclusion already chosen. Examine who benefits from the standard and who can challenge it. Intelligence without accountability becomes manipulation."
+   }
+  },
+  {
+   "id": "pentacles_01_ace",
+   "name": "Ace of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Ace",
+   "upright": {
+    "keywords": [
+     "opportunity",
+     "material beginning",
+     "grounded potential"
+    ],
+    "text": "A practical opportunity is available in work, resources, health, or the physical world. The Ace of Pentacles favors a modest but real beginning. Plant carefully and give the possibility consistent conditions for growth."
+   },
+   "reversed": {
+    "keywords": [
+     "missed opportunity",
+     "poor foundation",
+     "scarcity thinking"
+    ],
+    "text": "A practical opening may be delayed, overlooked, or weakened by inadequate preparation. Check the foundation before investing more. Fear of scarcity can be as distorting as careless optimism."
+   }
+  },
+  {
+   "id": "pentacles_02_two",
+   "name": "Two of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Two",
+   "upright": {
+    "keywords": [
+     "adaptation",
+     "priorities",
+     "balancing demands"
+    ],
+    "text": "Several practical demands can be managed through flexibility and clear priorities. The Two of Pentacles favors an active balance rather than perfect stillness. Adjust the rhythm before adding another obligation."
+   },
+   "reversed": {
+    "keywords": [
+     "overcommitment",
+     "disorganization",
+     "dropped priority"
+    ],
+    "text": "Too many moving parts may be exceeding the system that holds them. Stop treating every demand as equally urgent. Reduce, delegate, or reschedule before imbalance decides for you."
+   }
+  },
+  {
+   "id": "pentacles_03_three",
+   "name": "Three of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Three",
+   "upright": {
+    "keywords": [
+     "collaboration",
+     "craft",
+     "shared work"
+    ],
+    "text": "Skill develops through practice, feedback, and cooperation with people who bring different strengths. The Three of Pentacles favors work whose quality can be examined. Build something others can meaningfully contribute to."
+   },
+   "reversed": {
+    "keywords": [
+     "poor teamwork",
+     "low standards",
+     "misaligned effort"
+    ],
+    "text": "Collaboration may be weakened by unclear roles, uneven effort, or resistance to useful feedback. Define what good work requires and who owns each part before continuing the build."
+   }
+  },
+  {
+   "id": "pentacles_04_four",
+   "name": "Four of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Four",
+   "upright": {
+    "keywords": [
+     "security",
+     "control",
+     "conservation"
+    ],
+    "text": "Protecting resources can create needed stability, but holding too tightly may turn security into stagnation. The Four of Pentacles asks what must be preserved and what must circulate to remain useful."
+   },
+   "reversed": {
+    "keywords": [
+     "release",
+     "financial fear",
+     "instability"
+    ],
+    "text": "Control over resources may be loosening through choice or circumstance. Release what can be shared, but do not confuse freedom with neglect. Rebuild security around realistic needs rather than fear."
+   }
+  },
+  {
+   "id": "pentacles_05_five",
+   "name": "Five of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Five",
+   "upright": {
+    "keywords": [
+     "hardship",
+     "exclusion",
+     "material worry"
+    ],
+    "text": "Material difficulty or a sense of exclusion may be narrowing what you can see. The Five of Pentacles asks you to seek available support without shame. Hardship is a condition, not a measure of worth."
+   },
+   "reversed": {
+    "keywords": [
+     "recovery",
+     "assistance",
+     "improving conditions"
+    ],
+    "text": "Conditions may be beginning to improve through help, changed circumstances, or a willingness to reenter connection. Accept practical support and strengthen the small structures that make recovery durable."
+   }
+  },
+  {
+   "id": "pentacles_06_six",
+   "name": "Six of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Six",
+   "upright": {
+    "keywords": [
+     "generosity",
+     "exchange",
+     "material balance"
+    ],
+    "text": "Resources are moving between those who can give and those who need support. The Six of Pentacles favors generosity with dignity and clear terms. Notice the power created by both giving and receiving."
+   },
+   "reversed": {
+    "keywords": [
+     "strings attached",
+     "debt",
+     "unequal exchange"
+    ],
+    "text": "An offer may carry hidden conditions, or an exchange may reinforce dependence rather than relieve it. Clarify expectations and restore agency. Help that humiliates or controls is not balanced generosity."
+   }
+  },
+  {
+   "id": "pentacles_07_seven",
+   "name": "Seven of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Seven",
+   "upright": {
+    "keywords": [
+     "assessment",
+     "patience",
+     "long-term growth"
+    ],
+    "text": "Sustained effort has reached a point where progress should be evaluated. The Seven of Pentacles favors patience, but not passive repetition. Measure what is growing and adjust what is not."
+   },
+   "reversed": {
+    "keywords": [
+     "impatience",
+     "poor return",
+     "wasted effort"
+    ],
+    "text": "The return may not justify the energy being invested, or impatience may be judging growth too soon. Use evidence to distinguish a slow harvest from a field that needs a different approach."
+   }
+  },
+  {
+   "id": "pentacles_08_eight",
+   "name": "Eight of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Eight",
+   "upright": {
+    "keywords": [
+     "practice",
+     "mastery",
+     "dedicated work"
+    ],
+    "text": "Improvement comes through repetition undertaken with attention. The Eight of Pentacles favors apprenticeship, craft, and willingness to revise. Let each attempt teach the next rather than merely increasing the count."
+   },
+   "reversed": {
+    "keywords": [
+     "perfectionism",
+     "poor workmanship",
+     "empty repetition"
+    ],
+    "text": "Work may be repeated without learning, or perfectionism may prevent completion. Return to the purpose of the craft. Quality grows through attentive correction, not endless punishment of every flaw."
+   }
+  },
+  {
+   "id": "pentacles_09_nine",
+   "name": "Nine of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Nine",
+   "upright": {
+    "keywords": [
+     "independence",
+     "earned comfort",
+     "self-sufficiency"
+    ],
+    "text": "Patient effort has created a measure of independence and material ease. The Nine of Pentacles invites enjoyment of what has been cultivated. Receive comfort without forgetting the relationships and conditions that supported it."
+   },
+   "reversed": {
+    "keywords": [
+     "dependence",
+     "overwork",
+     "unstable luxury"
+    ],
+    "text": "The appearance of independence may rest on exhaustion, debt, or support that has not been acknowledged. Reassess what true sufficiency requires. Comfort becomes steadier when its costs are visible."
+   }
+  },
+  {
+   "id": "pentacles_10_ten",
+   "name": "Ten of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Ten",
+   "upright": {
+    "keywords": [
+     "legacy",
+     "lasting security",
+     "shared resources"
+    ],
+    "text": "Resources, knowledge, or stability can extend beyond one individual moment. The Ten of Pentacles favors long-term stewardship and structures that support others. Consider what your choices are building for those who follow."
+   },
+   "reversed": {
+    "keywords": [
+     "unstable legacy",
+     "family conflict",
+     "short-term thinking"
+    ],
+    "text": "A structure meant to provide security may be strained by competing values or neglected foundations. Examine what is being preserved and for whom. Tradition without maintenance cannot guarantee stability."
+   }
+  },
+  {
+   "id": "pentacles_11_page",
+   "name": "Page of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Page",
+   "upright": {
+    "keywords": [
+     "study",
+     "practical ambition",
+     "new skill"
+    ],
+    "text": "A practical subject, skill, or opportunity deserves careful beginner's attention. The Page of Pentacles favors study, steady curiosity, and goals translated into repeatable steps. Start where progress can be measured."
+   },
+   "reversed": {
+    "keywords": [
+     "procrastination",
+     "poor follow-through",
+     "unrealistic goal"
+    ],
+    "text": "A useful goal may remain theoretical because the first routine has not been established. Reduce the scale until action becomes possible. Consistency will teach more than another elaborate plan."
+   }
+  },
+  {
+   "id": "pentacles_12_knight",
+   "name": "Knight of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Knight",
+   "upright": {
+    "keywords": [
+     "reliability",
+     "routine",
+     "patient progress"
+    ],
+    "text": "Steady work and dependable habits are more valuable now than dramatic speed. The Knight of Pentacles favors thoroughness, follow-through, and respect for ordinary maintenance. Continue, but remain awake to what the routine teaches."
+   },
+   "reversed": {
+    "keywords": [
+     "stagnation",
+     "boredom",
+     "rigid routine"
+    ],
+    "text": "Consistency may have become mechanical or resistant to necessary change. A routine should support the goal rather than replace it. Adjust one habit and restore conscious purpose to the work."
+   }
+  },
+  {
+   "id": "pentacles_13_queen",
+   "name": "Queen of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "Queen",
+   "upright": {
+    "keywords": [
+     "resourcefulness",
+     "practical care",
+     "grounded abundance"
+    ],
+    "text": "Care becomes tangible through attention to bodies, homes, resources, and daily needs. The Queen of Pentacles favors practical generosity and an abundance that is tended rather than merely displayed."
+   },
+   "reversed": {
+    "keywords": [
+     "self-neglect",
+     "material anxiety",
+     "overextension"
+    ],
+    "text": "Practical care for others may be depleting your own foundation, or material worry may crowd out every softer need. Restore the routines and boundaries that allow generosity to remain sustainable."
+   }
+  },
+  {
+   "id": "pentacles_14_king",
+   "name": "King of Pentacles",
+   "arcana": "minor",
+   "suit": "pentacles",
+   "rank": "King",
+   "upright": {
+    "keywords": [
+     "stewardship",
+     "prosperity",
+     "practical leadership"
+    ],
+    "text": "Material authority is best expressed through stewardship, reliability, and long-term judgment. The King of Pentacles favors building value that endures and using resources in ways that create genuine stability."
+   },
+   "reversed": {
+    "keywords": [
+     "greed",
+     "stubbornness",
+     "material control"
+    ],
+    "text": "Security may be pursued through accumulation, status, or control beyond what stability actually requires. Examine whether resources are serving life or replacing it. Stewardship includes circulation as well as possession."
+   }
+  }
+ ],
+ "spreads": [
+  {
+   "name": "One Card",
+   "label": "ONE CARD — FOCUS",
+   "positions": [
+    "FOCUS"
+   ],
+   "layout": "row",
+   "description": "A focused single-card reading that clarifies the central energy, lesson, or guidance surrounding your question."
+  },
+  {
+   "name": "Situation and Advice",
+   "label": "TWO CARD — SITUATION · ADVICE",
+   "positions": [
+    "SITUATION",
+    "ADVICE"
+   ],
+   "layout": "row",
+   "description": "A direct two-card reading that names what is happening now and the most useful way to respond."
+  },
+  {
+   "name": "Release and Receive",
+   "label": "TWO CARD — RELEASE · RECEIVE",
+   "positions": [
+    "RELEASE",
+    "RECEIVE"
+   ],
+   "layout": "row",
+   "description": "Shows what is ready to be released and what can enter when space is made."
+  },
+  {
+   "name": "Choice and Cost",
+   "label": "TWO CARD — CHOICE · COST",
+   "positions": [
+    "WHAT I CHOOSE",
+    "WHAT IT ASKS OF ME"
+   ],
+   "layout": "row",
+   "description": "Examines the path you are considering alongside the commitment, tradeoff, or consequence it requires."
+  },
+  {
+   "name": "Past, Present, and Emerging",
+   "label": "THREE CARD — PAST · PRESENT · EMERGING",
+   "positions": [
+    "PAST",
+    "PRESENT",
+    "EMERGING"
+   ],
+   "layout": "row",
+   "description": "Traces the influence of the past through the present and into the energy now beginning to form."
+  },
+  {
+   "name": "Mind, Body, and Spirit",
+   "label": "THREE CARD — MIND · BODY · SPIRIT",
+   "positions": [
+    "MIND",
+    "BODY",
+    "SPIRIT"
+   ],
+   "layout": "row",
+   "description": "Checks the alignment of your thoughts, physical needs, and inner life."
+  },
+  {
+   "name": "Problem, Root, and Remedy",
+   "label": "THREE CARD — PROBLEM · ROOT · REMEDY",
+   "positions": [
+    "PROBLEM",
+    "ROOT",
+    "REMEDY"
+   ],
+   "layout": "row",
+   "description": "Identifies the visible problem, its deeper source, and a constructive response."
+  },
+  {
+   "name": "Strength, Challenge, and Next Step",
+   "label": "THREE CARD — STRENGTH · CHALLENGE · NEXT STEP",
+   "positions": [
+    "STRENGTH",
+    "CHALLENGE",
+    "NEXT STEP"
+   ],
+   "layout": "row",
+   "description": "Balances the resource already available to you against the obstacle ahead and the next practical move."
+  },
+  {
+   "name": "Relationship Pulse",
+   "label": "THREE CARD — YOU · OTHER · CONNECTION",
+   "positions": [
+    "YOU",
+    "OTHER",
+    "CONNECTION"
+   ],
+   "layout": "row",
+   "description": "Reads your energy, the other person's energy, and the connection created between you."
+  },
+  {
+   "name": "Think, Feel, and Do",
+   "label": "THREE CARD — THINK · FEEL · DO",
+   "positions": [
+    "THINK",
+    "FEEL",
+    "DO"
+   ],
+   "layout": "row",
+   "description": "Separates thought, emotion, and action so you can see where they align or conflict."
+  },
+  {
+   "name": "Stop, Start, and Continue",
+   "label": "THREE CARD — STOP · START · CONTINUE",
+   "positions": [
+    "STOP",
+    "START",
+    "CONTINUE"
+   ],
+   "layout": "row",
+   "description": "Offers a simple course correction by showing what to end, begin, and sustain."
+  },
+  {
+   "name": "Daily Guidance",
+   "label": "THREE CARD — THEME · CAUTION · ACTION",
+   "positions": [
+    "THEME",
+    "CAUTION",
+    "ACTION"
+   ],
+   "layout": "row",
+   "description": "Frames the day through its main theme, a caution to remember, and one grounded action."
+  },
+  {
+   "name": "Four-Card Guidance",
+   "label": "FOUR CARD — PRESENT · CHALLENGE · GUIDANCE · OUTCOME",
+   "positions": [
+    "PRESENT",
+    "CHALLENGE",
+    "GUIDANCE",
+    "OUTCOME"
+   ],
+   "layout": "row",
+   "description": "Surveys the present situation, its challenge, available guidance, and likely direction."
+  },
+  {
+   "name": "Situation, Advice, Avoid, and Outcome",
+   "label": "FOUR CARD — SITUATION · ADVICE · AVOID · OUTCOME",
+   "positions": [
+    "SITUATION",
+    "ADVICE",
+    "WHAT TO AVOID",
+    "POSSIBLE OUTCOME"
+   ],
+   "layout": "row",
+   "description": "Clarifies the situation, a helpful response, a counterproductive pattern, and the outcome your choices may support."
+  },
+  {
+   "name": "Inner Conflict",
+   "label": "FOUR CARD — CONSCIOUS · HIDDEN · TENSION · INTEGRATION",
+   "positions": [
+    "CONSCIOUS WANT",
+    "HIDDEN WANT",
+    "SOURCE OF TENSION",
+    "INTEGRATION"
+   ],
+   "layout": "row",
+   "description": "Reveals the conscious and hidden desires creating tension and suggests a way to integrate them."
+  },
+  {
+   "name": "Self-Love Check-In",
+   "label": "FOUR CARD — SELF · NEED · STRENGTH · CARE",
+   "positions": [
+    "RELATIONSHIP WITH SELF",
+    "NEGLECTED NEED",
+    "STRENGTH",
+    "CARING ACTION"
+   ],
+   "layout": "row",
+   "description": "Examines your relationship with yourself, an unmet need, an existing strength, and a caring action."
+  },
+  {
+   "name": "New Connection",
+   "label": "FOUR CARD — ATTRACTION · PACING · SIGNAL · CONVERSATION",
+   "positions": [
+    "ATTRACTION",
+    "PACING",
+    "SIGNAL TO NOTICE",
+    "HONEST CONVERSATION"
+   ],
+   "layout": "row",
+   "description": "Explores attraction, healthy pacing, a signal to notice, and the conversation that can build clarity."
+  },
+  {
+   "name": "Lunar Reflection",
+   "label": "FOUR CARD — RELEASE · RETAIN · RECEIVE · INTEGRATE",
+   "positions": [
+    "RELEASE",
+    "RETAIN",
+    "RECEIVE",
+    "INTEGRATE"
+   ],
+   "layout": "row",
+   "description": "Uses a release-retain-receive-integrate cycle for reflection at a transition or turning point."
+  },
+  {
+   "name": "Five-Card Cross",
+   "label": "FIVE CARD — CROSS",
+   "positions": [
+    "PRESENT",
+    "CHALLENGE",
+    "PAST",
+    "FUTURE",
+    "POTENTIAL"
+   ],
+   "layout": "cross",
+   "description": "Places the present at the center of past, future, challenge, and potential influences."
+  },
+  {
+   "name": "Shadow Work",
+   "label": "FIVE CARD — SHADOW WORK",
+   "positions": [
+    "RECURRING PATTERN",
+    "HIDDEN ROOT",
+    "PROTECTIVE PURPOSE",
+    "PRESENT COST",
+    "SAFE RESPONSE"
+   ],
+   "layout": "row",
+   "description": "Approaches a recurring pattern with compassion by exploring its root, protective purpose, current cost, and a safer response."
+  },
+  {
+   "name": "Career Path",
+   "label": "FIVE CARD — CAREER PATH",
+   "positions": [
+    "PRESENT POSITION",
+    "UNDERUSED STRENGTH",
+    "OBSTACLE",
+    "PROMISING DIRECTION",
+    "NEXT MOVE"
+   ],
+   "layout": "row",
+   "description": "Reviews your current work position, overlooked strengths, obstacles, promising direction, and next move."
+  },
+  {
+   "name": "Healing After Heartbreak",
+   "label": "FIVE CARD — HEARTBREAK HEALING",
+   "positions": [
+    "WHAT HURTS",
+    "WHAT LINGERS",
+    "WHAT TO GRIEVE",
+    "WHAT SUPPORTS ME",
+    "WAY FORWARD"
+   ],
+   "layout": "row",
+   "description": "Supports emotional recovery by naming the hurt, what lingers, what needs grieving, available support, and a way forward."
+  },
+  {
+   "name": "Life Purpose",
+   "label": "FIVE CARD — LIFE PURPOSE",
+   "positions": [
+    "CORE GIFT",
+    "DEEPEST VALUE",
+    "WORK TO DO",
+    "SERVICE",
+    "NEXT EXPERIMENT"
+   ],
+   "layout": "row",
+   "description": "Connects your gifts and values with meaningful work, service, and a small experiment you can begin."
+  },
+  {
+   "name": "Financial Health Check",
+   "label": "FIVE CARD — FINANCIAL HEALTH",
+   "positions": [
+    "CURRENT FOUNDATION",
+    "MONEY PATTERN",
+    "PRESSURE",
+    "RESOURCE",
+    "PRACTICAL STEP"
+   ],
+   "layout": "row",
+   "description": "Assesses your material foundation, money patterns, current pressure, available resources, and a practical step."
+  },
+  {
+   "name": "Goal Setting",
+   "label": "FIVE CARD — GOAL SETTING",
+   "positions": [
+    "TRUE GOAL",
+    "MOTIVATION",
+    "OBSTACLE",
+    "RESOURCE",
+    "FIRST MILESTONE"
+   ],
+   "layout": "row",
+   "description": "Tests a goal against your motivation, obstacles, resources, and the first milestone that can make it real."
+  },
+  {
+   "name": "Pros and Cons",
+   "label": "FIVE CARD — PROS · CONS · UNKNOWN · NEXT STEP",
+   "positions": [
+    "QUESTION",
+    "BENEFIT",
+    "COST",
+    "UNKNOWN",
+    "NEXT STEP"
+   ],
+   "layout": "row",
+   "description": "Looks beyond a simple yes or no by weighing benefit, cost, uncertainty, and the next informed step."
+  },
+  {
+   "name": "Four Elements",
+   "label": "FIVE CARD — FOUR ELEMENTS",
+   "positions": [
+    "EARTH",
+    "AIR",
+    "FIRE",
+    "WATER",
+    "INTEGRATION"
+   ],
+   "layout": "cross",
+   "description": "Checks the balance of earth, air, fire, and water, then shows how their energies can be integrated."
+  },
+  {
+   "name": "Relationship Mirror",
+   "label": "SIX CARD — RELATIONSHIP MIRROR",
+   "positions": [
+    "MY ENERGY",
+    "THEIR ENERGY",
+    "SHARED DYNAMIC",
+    "UNSPOKEN NEED",
+    "NEEDED BOUNDARY",
+    "GROWTH POTENTIAL"
+   ],
+   "layout": "mirror",
+   "description": "Compares both people's energy, the shared dynamic, unspoken needs, necessary boundaries, and growth potential."
+  },
+  {
+   "name": "Business Idea",
+   "label": "SIX CARD — BUSINESS IDEA",
+   "positions": [
+    "CORE IDEA",
+    "REAL NEED",
+    "UNIQUE VALUE",
+    "RESOURCE",
+    "RISK",
+    "SMALLEST TEST"
+   ],
+   "layout": "grid",
+   "description": "Tests an idea against a real need, its distinctive value, available resources, risks, and the smallest useful experiment."
+  },
+  {
+   "name": "Personal Growth Pyramid",
+   "label": "SIX CARD — GROWTH PYRAMID",
+   "positions": [
+    "FOUNDATION",
+    "LESSON",
+    "ACTION",
+    "SUPPORT",
+    "EMERGING STRENGTH",
+    "POTENTIAL"
+   ],
+   "layout": "pyramid",
+   "description": "Builds from your current foundation through lesson, action, and support toward an emerging strength and potential."
+  },
+  {
+   "name": "Career Change",
+   "label": "SIX CARD — CAREER CHANGE",
+   "positions": [
+    "WHY CHANGE",
+    "WHAT TO KEEP",
+    "WHAT TO RELEASE",
+    "READINESS",
+    "RISK",
+    "NEXT MOVE"
+   ],
+   "layout": "grid",
+   "description": "Explores why change is calling, what to keep and release, your readiness, the risk, and the next move."
+  },
+  {
+   "name": "Creative Project",
+   "label": "SIX CARD — CREATIVE PROJECT",
+   "positions": [
+    "SPARK",
+    "PURPOSE",
+    "RESOURCE",
+    "BLOCK",
+    "EXPERIMENT",
+    "POTENTIAL"
+   ],
+   "layout": "grid",
+   "description": "Follows a project from its spark and purpose through resources, blocks, experimentation, and potential."
+  },
+  {
+   "name": "Seven-Card Horseshoe",
+   "label": "SEVEN CARD — HORSESHOE",
+   "positions": [
+    "PAST",
+    "PRESENT",
+    "HIDDEN INFLUENCE",
+    "OBSTACLE",
+    "ENVIRONMENT",
+    "ADVICE",
+    "OUTCOME"
+   ],
+   "layout": "horseshoe",
+   "description": "Offers a broad arc from past and present influences through hidden factors, obstacles, environment, advice, and outcome."
+  },
+  {
+   "name": "Two-Path Decision",
+   "label": "SEVEN CARD — TWO-PATH DECISION",
+   "positions": [
+    "CORE ISSUE",
+    "PATH A — GIFT",
+    "PATH A — COST",
+    "PATH A — DIRECTION",
+    "PATH B — GIFT",
+    "PATH B — COST",
+    "PATH B — DIRECTION"
+   ],
+   "layout": "branches",
+   "description": "Compares two choices by showing the gift, cost, and direction of each around the same core issue."
+  },
+  {
+   "name": "Chakra Alignment",
+   "label": "SEVEN CARD — CHAKRA ALIGNMENT",
+   "positions": [
+    "ROOT",
+    "SACRAL",
+    "SOLAR PLEXUS",
+    "HEART",
+    "THROAT",
+    "THIRD EYE",
+    "CROWN"
+   ],
+   "layout": "chakra",
+   "description": "Moves from root to crown to show where energy feels supported, strained, or ready for attention."
+  },
+  {
+   "name": "Week Ahead",
+   "label": "SEVEN CARD — WEEK AHEAD",
+   "positions": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ],
+   "layout": "horseshoe",
+   "description": "Assigns one card to each day to reveal the week's changing rhythm and useful points of attention."
+  },
+  {
+   "name": "Stay or Go",
+   "label": "SEVEN CARD — STAY OR GO",
+   "positions": [
+    "CORE NEED",
+    "STAY — GIFT",
+    "STAY — COST",
+    "STAY — DIRECTION",
+    "GO — GIFT",
+    "GO — COST",
+    "GO — DIRECTION"
+   ],
+   "layout": "branches",
+   "description": "Compares staying and leaving through the gift, cost, and likely direction of each path."
+  },
+  {
+   "name": "Relationship Deep Dive",
+   "label": "SEVEN CARD — RELATIONSHIP DEEP DIVE",
+   "positions": [
+    "MY POSITION",
+    "THEIR POSITION",
+    "SHARED STRENGTH",
+    "TENSION",
+    "UNSPOKEN TRUTH",
+    "NEEDED ACTION",
+    "DIRECTION"
+   ],
+   "layout": "horseshoe",
+   "description": "Examines both partners, the bond's strength and tension, an unspoken truth, needed action, and direction."
+  },
+  {
+   "name": "Nine-Card Portrait",
+   "label": "NINE CARD — PORTRAIT",
+   "positions": [
+    "PAST MIND",
+    "PRESENT MIND",
+    "EMERGING MIND",
+    "PAST HEART",
+    "HEART OF MATTER",
+    "EMERGING HEART",
+    "PAST FOUNDATION",
+    "PRESENT FOUNDATION",
+    "EMERGING FOUNDATION"
+   ],
+   "layout": "grid",
+   "description": "Maps past, present, and emerging influences across mind, heart, and practical foundation."
+  },
+  {
+   "name": "Seasonal Compass",
+   "label": "NINE CARD — SEASONAL COMPASS",
+   "positions": [
+    "CENTER",
+    "NORTH",
+    "NORTHEAST",
+    "EAST",
+    "SOUTHEAST",
+    "SOUTH",
+    "SOUTHWEST",
+    "WEST",
+    "NORTHWEST"
+   ],
+   "layout": "compass",
+   "description": "Places your central theme within eight surrounding directions to reveal pressures, supports, and possible movement."
+  },
+  {
+   "name": "Celtic Cross",
+   "label": "TEN CARD — CELTIC CROSS",
+   "positions": [
+    "PRESENT",
+    "CROSSING INFLUENCE",
+    "FOUNDATION",
+    "PAST",
+    "POSSIBILITY",
+    "NEAR FUTURE",
+    "SELF",
+    "ENVIRONMENT",
+    "HOPES AND FEARS",
+    "DIRECTION"
+   ],
+   "layout": "celtic_cross",
+   "description": "A comprehensive reading of the present issue, what crosses it, its roots and history, emerging possibilities, and the inner and outer forces shaping its direction."
+  },
+  {
+   "name": "Tree of Life",
+   "label": "TEN CARD — TREE OF LIFE",
+   "positions": [
+    "CROWN",
+    "WISDOM",
+    "UNDERSTANDING",
+    "MERCY",
+    "STRENGTH",
+    "HARMONY",
+    "DESIRE",
+    "INTELLECT",
+    "FOUNDATION",
+    "MANIFESTATION"
+   ],
+   "layout": "tree",
+   "description": "Uses ten interconnected stations to trace an issue from higher purpose and understanding into emotion, intellect, foundation, and manifestation."
+  },
+  {
+   "name": "Year Ahead",
+   "label": "TWELVE CARD — YEAR AHEAD",
+   "positions": [
+    "JANUARY",
+    "FEBRUARY",
+    "MARCH",
+    "APRIL",
+    "MAY",
+    "JUNE",
+    "JULY",
+    "AUGUST",
+    "SEPTEMBER",
+    "OCTOBER",
+    "NOVEMBER",
+    "DECEMBER"
+   ],
+   "layout": "wheel",
+   "description": "Provides one card for each month to reveal the themes, transitions, and rhythm of the coming year."
+  },
+  {
+   "name": "Zodiac Wheel",
+   "label": "TWELVE CARD — ZODIAC WHEEL",
+   "positions": [
+    "SELF",
+    "RESOURCES",
+    "COMMUNICATION",
+    "HOME",
+    "CREATIVITY",
+    "ROUTINE",
+    "PARTNERSHIP",
+    "TRANSFORMATION",
+    "BELIEFS",
+    "VOCATION",
+    "COMMUNITY",
+    "INNER LIFE"
+   ],
+   "layout": "wheel",
+   "description": "Reads twelve areas of life-from identity and resources to relationships, vocation, community, and inner life-as one complete cycle."
+  }
+ ]
+}
