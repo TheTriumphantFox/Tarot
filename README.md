@@ -22,6 +22,13 @@ JavaScript, with no server side.
   both versions the same nonce, clock and entropy and requires the same seeds,
   cards and orientations. Fresh entropy comes from the browser's cryptographic
   generator, and the browser's clock is coarser than the Windows one.
+- Two optional switches add live sensors. `MOTION + COMPASS` reads a phone's
+  movement, tilt and heading; it turns itself on where the browser needs no
+  permission, and iPhones ask first. `MICROPHONE` is always off until it is
+  switched on, and turns off when the page is hidden. Every reading is hashed on
+  the device as it arrives, then dropped: never recorded, saved or sent. Draws
+  with a sensor on use the web-only seed protocol v5; without one they are v4,
+  the same as the Windows app.
 - Keep the page open while it listens. Browsers slow the timers of a hidden page,
   so switching away stops the measurement without drawing any cards.
 - There are no accounts, ads or analytics, and readings are never saved or sent.

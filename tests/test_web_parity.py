@@ -120,6 +120,55 @@ class WebParityTests(unittest.TestCase):
             self.assertEqual(mac, hmac.digest(message, message, "sha256").hex())
 
 
+    def test_sensor_draws_use_v5_and_every_reading_counts(self):
+        """Rebuild the web-only v5 seeds from their written definition."""
+        script = """
+import {SignalSession} from './web/session.js'; import {hex} from './web/sha256.js';
+import {readFileSync} from 'node:fs';
+const {cards} = JSON.parse(readFileSync('web/data.json'));
+const state = {direction:'forward', drift:0, filter_mode:'low', frequency:437, resonance:50};
+const run = (digest, readings) => {
+  let now = 0;
+  const s = new SignalSession(cards, {nonceProvider:()=>new Uint8Array(32),
+    entropyProvider:()=>new Uint8Array(32), clock:()=>now+=1000});
+  s.recordEvent('drift', 1, 'up');
+  const sensors = digest && {digest, readings, sources:['microphone','motion']};
+  const seeds = [0,1,2,3,4,5].map(i=>s.captureSeedSample(state, i, i === 2 ? null : sensors));
+  const [r] = s.drawFromSamples(state, 1, 1, seeds, sensors);
+  return {seeds:seeds.map(hex), master:r.masterSeedHex, digest:r.interactionDigestHex};
+};
+console.log(JSON.stringify([run('aa',7), run('ab',7), run('aa',8), run(null)]));
+"""
+        out = json.loads(subprocess.run(
+            [NODE, "--input-type=module", "-e", script],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout)
+        self.assertEqual(len({run["master"] for run in out}), 4)
+        self.assertEqual(len({run["seeds"][0] for run in out}), 4)
+        self.assertEqual(len({run["seeds"][2] for run in out}), 1)  # sensor off for that sample
+
+        def seal(payload):
+            text = json.dumps(payload, separators=(",", ":"), sort_keys=True)
+            return hashlib.sha256(text.encode()).hexdigest()
+
+        first, zero = out[0], "00" * 32
+        state = ControlState().as_seed_data()
+        sensors = {"digest": "aa", "readings": 7, "sources": ["microphone", "motion"]}
+        self.assertEqual(first["seeds"][0], seal({
+            "control_state": state, "draw_number_start": 1, "elapsed_ns": 2000,
+            "fresh_os_entropy": zero, "interaction_count": 1,
+            "interaction_digest": first["digest"], "nonce": zero,
+            "protocol": "signal-tarot-sample-v3", "sample_index": 0, "sensors": sensors,
+        }))
+        self.assertEqual(first["master"], seal({
+            "card_count": 1, "draw_number_start": 1, "duration_seconds": 1,
+            "final_control_state": state, "final_elapsed_ns": 8000,
+            "final_interaction_count": 1, "final_interaction_digest": first["digest"],
+            "nonce": zero, "protocol": "signal-tarot-seed-v5", "sample_count": 6,
+            "sample_seeds": first["seeds"], "sensors": sensors,
+        }))
+
+
 class WebAssetTests(unittest.TestCase):
     def test_web_data_is_current(self):
         spec = importlib.util.spec_from_file_location("build_web", ROOT / "tools" / "build-web.py")

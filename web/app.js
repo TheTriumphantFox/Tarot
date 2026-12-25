@@ -1,6 +1,7 @@
 import { Dial, Lever, SignalMeter } from "./controls.js";
 import { cardSpeech, formatSpreadReading, keywordLine, orientation, spreadSpeech } from "./interpretation.js";
 import { layoutSpread } from "./layout.js";
+import { Senses } from "./senses.js";
 import { DURATIONS, SAMPLE_INTERVAL_MS, SAMPLES_PER_SECOND, SignalSession } from "./session.js";
 import { Speech } from "./speech.js";
 
@@ -13,7 +14,7 @@ const INTRO = `HOW TO USE THE INSTRUMENT
 
 THE ENTROPY ENGINE
 
-Throughout the measurement window, the instrument gathers a rapid series of changing signals from your settings, the path and timing of your movements, and fresh uncertainty supplied by your device. Each moment is sealed separately, then all of them are fused into one final signal that determines the cards.
+Throughout the measurement window, the instrument gathers a rapid series of changing signals from your settings, the path and timing of your movements, and fresh uncertainty supplied by your device. With Motion + Compass or the Microphone on, the movement around the instrument and the sound of the room are sealed in as well. Each moment is sealed separately, then all of them are fused into one final signal that determines the cards.
 
 After a reading, draw again with the same settings or retune the instrument first.`;
 
@@ -23,6 +24,8 @@ const ui = {
   sigil: $("sigil"), status: $("status"), description: $("description"), art: $("art"),
   content: $("content"), name: $("card-name"), orientation: $("orientation"), keywords: $("keywords"),
   reading: $("reading"), deck: $("deck"), voice: $("voice"), offline: $("offline"),
+  motion: $("motion"), motionNote: $("motion-note"),
+  microphone: $("microphone"), microphoneNote: $("microphone-note"),
   spread: $("spread"), draw: $("draw"), reset: $("reset"), overlay: $("overlay"),
 };
 
@@ -34,8 +37,8 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
 let session = new SignalSession(cards);
 let busy = false;
-let measuring = null; // {spread, duration, samples, timer}
-let reading = null; // {results, spread, sampleCount}
+let measuring = null; // {spread, duration, samples, firstSense, sense, timer}
+let reading = null; // {results, spread, sampleCount, sensed}
 let detail = -1; // index of the open card, or -1
 let run = 0; // raised to abandon a deal in progress
 
@@ -73,6 +76,50 @@ const state = () => ({
 });
 const setControlsEnabled = (enabled) =>
   Object.values(controls).forEach((control) => control.setEnabled(enabled));
+
+// ---------- Live sensors
+
+const senses = new Senses({
+  onLevel: (level) => { if (!busy || measuring) meter.pulse(Math.min(0.9, level)); },
+  onChange: () => {
+    ui.motion.checked = senses.isOn("motion");
+    ui.microphone.checked = senses.isOn("microphone");
+    ui.motionNote.textContent = ui.motion.checked ? "Sealing movement" : "Off";
+    ui.microphoneNote.textContent = ui.microphone.checked ? "Listening, not recording" : "Off";
+  },
+});
+
+async function toggleSense(box, note, start, stop, missing) {
+  if (!box.checked) return stop();
+  box.disabled = true;
+  note.textContent = "Starting…";
+  const outcome = await start();
+  box.disabled = outcome === "missing";
+  if (outcome === "on") return;
+  box.checked = false;
+  note.textContent = outcome === "missing" ? missing : "Blocked in this browser's settings";
+}
+const toggleMotion = () => toggleSense(
+  ui.motion, ui.motionNote, () => senses.startMotion(), () => senses.stopMotion(), "No sensors found");
+const toggleMicrophone = () => toggleSense(
+  ui.microphone, ui.microphoneNote, () => senses.startSound(), () => senses.stopSound(), "None found");
+
+ui.motion.addEventListener("change", toggleMotion);
+ui.microphone.addEventListener("change", toggleMicrophone);
+ui.microphone.disabled = !Senses.soundExists;
+ui.microphoneNote.textContent = Senses.soundExists ? "Off" : "Not available";
+if (!Senses.motionExists) {
+  ui.motionNote.textContent = "No sensors found";
+} else {
+  ui.motion.disabled = false;
+  ui.motionNote.textContent = "Off";
+  // Where no permission has to be asked for, motion joins in if the hardware exists.
+  Senses.motionAllowed().then((allowed) => {
+    if (!allowed || ui.motion.checked || ui.motion.disabled) return;
+    ui.motion.checked = true;
+    toggleMotion();
+  });
+}
 
 // ---------- Text
 
@@ -228,7 +275,7 @@ function closeDetail() {
 }
 
 function showSummary() {
-  const { results, spread, sampleCount } = reading;
+  const { results, spread, sampleCount, sensed } = reading;
   const single = results.length === 1;
   if (single) {
     const [result] = results;
@@ -243,6 +290,7 @@ function showSummary() {
     setStatus("THE DECK IS EXHAUSTED · RESET TO CONTINUE", "red");
   } else {
     setStatus(`SIGNAL HELD — ${String(sampleCount).padStart(2, "0")} SEEDS FUSED  ·  ` +
+      (sensed === null ? "" : `${sensed} SENSOR READINGS SEALED  ·  `) +
       (single ? "DRAW AGAIN OR RETUNE" : "SELECT A CARD FOR DETAILS, DRAW AGAIN, OR RETUNE"));
   }
 }
@@ -256,7 +304,7 @@ function beginReading() {
   if (ui.voice.checked) speech.unlock();
   busy = true;
   detail = -1;
-  measuring = { spread, duration: controls.duration.value, samples: [] };
+  measuring = { spread, duration: controls.duration.value, samples: [], firstSense: null, sense: null };
   controls.duration.setEnabled(false);
   ui.reset.disabled = true;
   setHeading("—", "CONTROLS ARE LIVE — MOVE THEM THROUGH THE SIGNAL");
@@ -271,7 +319,12 @@ function beginReading() {
 
 function sample() {
   const { samples, duration } = measuring;
-  samples.push(session.captureSeedSample(state(), samples.length));
+  const sense = senses.snapshot();
+  if (sense) {
+    measuring.firstSense ??= sense;
+    measuring.sense = sense;
+  }
+  samples.push(session.captureSeedSample(state(), samples.length, sense));
   if (samples.length > duration * SAMPLES_PER_SECOND) finishMeasurement();
   else measuring.timer = setTimeout(sample, SAMPLE_INTERVAL_MS);
 }
@@ -279,7 +332,9 @@ function sample() {
 // Browsers slow or freeze timers in a hidden page, so the window would no longer be
 // the length that was chosen. Stop it instead of drawing from a broken one.
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden || !measuring) return;
+  if (!document.hidden) return;
+  senses.stopSound(); // the microphone never stays open behind another page
+  if (!measuring) return;
   clearTimeout(measuring.timer);
   measuring = null;
   busy = false;
@@ -292,14 +347,16 @@ document.addEventListener("visibilitychange", () => {
 });
 
 async function finishMeasurement() {
-  const { spread, duration, samples } = measuring;
-  const results = session.drawFromSamples(state(), spread.positions.length, duration, samples);
+  const { spread, duration, samples, firstSense, sense } = measuring;
+  const results = session.drawFromSamples(state(), spread.positions.length, duration, samples, sense);
   measuring = null;
   const mine = ++run;
   ui.overlay.hidden = true;
   setControlsEnabled(false);
   refresh();
-  reading = { results, spread, sampleCount: samples.length };
+  reading = {
+    results, spread, sampleCount: samples.length, sensed: sense && sense.readings - firstSense.readings,
+  };
   setStatus(`FUSING ${String(samples.length).padStart(2, "0")} SAMPLE SEEDS…`, "amber");
   setHeading("—", "CARRIER SEARCH IN PROGRESS");
   const places = showSpread(spread);
@@ -401,7 +458,10 @@ ui.voice.addEventListener("change", () => {
   if (detail >= 0) speech.speak(cardSpeech(reading.results[detail], reading.spread.positions[detail]));
   else speakReading();
 });
-addEventListener("pagehide", () => speech.stop());
+addEventListener("pagehide", () => {
+  speech.stop();
+  senses.stopSound();
+});
 
 // ---------- Spread choice, reset, keys, resizing
 
