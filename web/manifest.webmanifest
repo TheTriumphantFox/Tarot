@@ -1,0 +1,14 @@
+{
+  "name": "Signal Tarot",
+  "short_name": "Signal Tarot",
+  "description": "Tune the instrument, hold your question, and draw from the Thorn Reliquary.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e12",
+  "theme_color": "#0b0e12",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
