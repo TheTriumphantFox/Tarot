@@ -26,7 +26,12 @@
   <p class="subtitle" id="sigil"></p>
 </header>
 <main>
-  <section id="controls" aria-label="Instrument controls"></section>
+  <section id="controls" aria-label="Instrument controls">
+    <div id="senses" role="group" aria-label="Live sensors">
+      <label class="toggle"><input type="checkbox" id="motion" disabled> <span>MOTION + COMPASS<small id="motion-note"></small></span></label>
+      <label class="toggle"><input type="checkbox" id="microphone" disabled> <span>MICROPHONE<small id="microphone-note"></small></span></label>
+    </div>
+  </section>
   <section id="result" aria-label="Reading">
     <div id="content">
       <p id="status" role="status">THE SIGNAL IS QUIET</p>
@@ -38,12 +43,12 @@
       <p id="keywords"></p>
       <div id="reading"></div>
       <div id="extras">
-        <label id="voice-label"><input type="checkbox" id="voice" disabled> <span>VOICE UNAVAILABLE</span></label>
+        <label id="voice-label" class="toggle"><input type="checkbox" id="voice" disabled> <span>VOICE UNAVAILABLE</span></label>
         <button id="offline" class="quiet" type="button" hidden>SAVE ALL ART FOR OFFLINE</button>
       </div>
       <footer>
         <p>Signal Tarot is a reflective spiritual tool. It does not claim to verify spirit communication and should not replace medical, legal, financial, or mental-health advice.</p>
-        <p>Readings stay on this device and are never saved. <a href="https://github.com/TheTriumphantFox/Tarot">Source and Windows app</a></p>
+        <p>Readings stay on this device and are never saved. Motion and sound are sealed into the seed as they arrive, then dropped: never recorded, never sent. <a href="https://github.com/TheTriumphantFox/Tarot">Source and Windows app</a></p>
       </footer>
     </div>
     <div id="overlay" hidden><p>Concentrate on Your Question</p></div>

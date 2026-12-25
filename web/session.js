@@ -4,6 +4,9 @@ import { concat, hex, hmacSha256, sha256, utf8 } from "./sha256.js";
 
 const PROTOCOL = "signal-tarot-seed-v4";
 const SAMPLE_PROTOCOL = "signal-tarot-sample-v2";
+// Web only: used when a sensor is on. Without sensors a draw is plain v4.
+const SENSED_PROTOCOL = "signal-tarot-seed-v5";
+const SENSED_SAMPLE_PROTOCOL = "signal-tarot-sample-v3";
 export const SAMPLES_PER_SECOND = 5;
 export const SAMPLE_INTERVAL_MS = 200;
 export const DURATIONS = [1, 3, 5, 7, 10];
@@ -76,8 +79,11 @@ export class SignalSession {
     this.#digest = sha256(concat(this.#digest, canonicalJson(event)));
   }
 
-  /** state: {direction, drift, filter_mode, frequency, resonance} */
-  captureSeedSample(state, sampleIndex) {
+  /**
+   * state: {direction, drift, filter_mode, frequency, resonance}
+   * sensors: null, or {digest, readings, sources} from the live sensors
+   */
+  captureSeedSample(state, sampleIndex, sensors = null) {
     if (this.#events === 0) throw new Error("Tune at least one control before measuring the signal.");
     const elapsed = this.#clock() - this.#started;
     const entropy = this.#entropy(32);
@@ -90,12 +96,13 @@ export class SignalSession {
       interaction_digest: hex(this.#digest),
       fresh_os_entropy: hex(entropy),
       nonce: hex(this.#nonce),
-      protocol: SAMPLE_PROTOCOL,
+      protocol: sensors ? SENSED_SAMPLE_PROTOCOL : SAMPLE_PROTOCOL,
       sample_index: sampleIndex,
+      ...(sensors && { sensors }),
     }));
   }
 
-  drawFromSamples(state, count, durationSeconds, sampleSeeds) {
+  drawFromSamples(state, count, durationSeconds, sampleSeeds, sensors = null) {
     if (!DURATIONS.includes(durationSeconds)) throw new Error("Unknown measurement duration.");
     const expected = durationSeconds * SAMPLES_PER_SECOND + 1;
     if (sampleSeeds.length !== expected) {
@@ -117,8 +124,9 @@ export class SignalSession {
       final_interaction_digest: hex(this.#digest),
       draw_number_start: nextDraw,
       nonce: hex(this.#nonce),
-      protocol: PROTOCOL,
+      protocol: sensors ? SENSED_PROTOCOL : PROTOCOL,
       sample_count: sampleSeeds.length,
+      ...(sensors && { sensors }),
       sample_seeds: sampleSeeds.map(hex),
     }));
     const cardSeed = hmacSha256(masterSeed, utf8("card-selection"));
